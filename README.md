@@ -7,3 +7,4 @@ yum install jenkins -y
 systemctl start jenkins
 systemctl status jenkins
 welcome
+hey welcome
